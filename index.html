@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel" aria-labelledby="game-title">
+        <header class="top-bar">
+          <div>
+            <p class="eyebrow">Match all 8 pairs</p>
+            <h1 id="game-title">Memory Card Game</h1>
+          </div>
+
+          <button class="restart-button" id="restartButton" type="button">
+            Restart
+          </button>
+        </header>
+
+        <div class="stats" aria-label="Game statistics">
+          <div class="stat">
+            <span class="stat-label">Moves</span>
+            <strong id="moveCount">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Time</span>
+            <strong id="timer">00:00</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Pairs</span>
+            <strong><span id="matchedCount">0</span>/8</strong>
+          </div>
+        </div>
+
+        <section
+          class="board"
+          id="gameBoard"
+          aria-label="Memory card board"
+        ></section>
+      </section>
+    </main>
+
+    <div class="modal hidden" id="winModal" role="dialog" aria-modal="true">
+      <div class="modal-content">
+        <p class="eyebrow">Perfect match</p>
+        <h2>You won!</h2>
+        <p id="winSummary">You matched every pair.</p>
+        <button class="restart-button" id="playAgainButton" type="button">
+          Play again
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
